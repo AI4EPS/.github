@@ -407,6 +407,7 @@ ADLoc,2026-12-05,clones,2,2
 ADLoc,2026-12-06,clones,4,4
 ADLoc,2026-12-07,clones,16,8
 ADLoc,2026-12-08,clones,2,2
+ADLoc,2026-12-09,clones,2,2
 ADLoc,2026-07-26,views,0,0
 ADLoc,2026-07-27,views,0,0
 ADLoc,2026-07-28,views,1,1
@@ -543,6 +544,7 @@ ADLoc,2026-12-05,views,0,0
 ADLoc,2026-12-06,views,0,0
 ADLoc,2026-12-07,views,24,5
 ADLoc,2026-12-08,views,0,0
+ADLoc,2026-12-09,views,2,2
 ADTomo,2026-07-26,clones,0,0
 ADTomo,2026-07-27,clones,1,1
 ADTomo,2026-07-28,clones,2,2
@@ -2921,6 +2923,7 @@ EQNet,2026-12-05,clones,5,4
 EQNet,2026-12-06,clones,34,9
 EQNet,2026-12-07,clones,8,7
 EQNet,2026-12-08,clones,8,6
+EQNet,2026-12-09,clones,27,14
 EQNet,2026-07-26,views,6,3
 EQNet,2026-07-27,views,16,7
 EQNet,2026-07-28,views,7,3
@@ -3057,6 +3060,7 @@ EQNet,2026-12-05,views,7,5
 EQNet,2026-12-06,views,17,3
 EQNet,2026-12-07,views,2,2
 EQNet,2026-12-08,views,6,5
+EQNet,2026-12-09,views,10,3
 Earthquake_Catalog_Workshop,2026-07-26,clones,0,0
 Earthquake_Catalog_Workshop,2026-07-27,clones,0,0
 Earthquake_Catalog_Workshop,2026-07-28,clones,4,3
@@ -5761,6 +5765,7 @@ models,2026-12-05,clones,0,0
 models,2026-12-06,clones,0,0
 models,2026-12-07,clones,1,1
 models,2026-12-08,clones,1,1
+models,2026-12-09,clones,0,0
 models,2026-07-26,views,0,0
 models,2026-07-27,views,0,0
 models,2026-07-28,views,0,0
@@ -5897,6 +5902,7 @@ models,2026-12-05,views,3,1
 models,2026-12-06,views,0,0
 models,2026-12-07,views,1,1
 models,2026-12-08,views,0,0
+models,2026-12-09,views,0,0
 papers,2026-07-26,clones,0,0
 papers,2026-07-27,clones,0,0
 papers,2026-07-28,clones,1,1
