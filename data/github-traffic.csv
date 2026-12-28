@@ -152,6 +152,7 @@ repo,date,metric,count,uniques
 .github,2026-12-23,clones,9,8
 .github,2026-12-24,clones,12,7
 .github,2026-12-25,clones,18,11
+.github,2026-12-26,clones,15,6
 .github,2026-07-26,views,0,0
 .github,2026-07-27,views,0,0
 .github,2026-07-28,views,0,0
@@ -305,6 +306,7 @@ repo,date,metric,count,uniques
 .github,2026-12-23,views,0,0
 .github,2026-12-24,views,0,0
 .github,2026-12-25,views,0,0
+.github,2026-12-26,views,0,0
 ADLoc,2026-07-26,clones,1,1
 ADLoc,2026-07-27,clones,0,0
 ADLoc,2026-07-28,clones,3,2
@@ -458,6 +460,7 @@ ADLoc,2026-12-22,clones,10,8
 ADLoc,2026-12-23,clones,0,0
 ADLoc,2026-12-24,clones,5,4
 ADLoc,2026-12-25,clones,2,2
+ADLoc,2026-12-26,clones,7,6
 ADLoc,2026-07-26,views,0,0
 ADLoc,2026-07-27,views,0,0
 ADLoc,2026-07-28,views,1,1
@@ -611,6 +614,7 @@ ADLoc,2026-12-22,views,2,2
 ADLoc,2026-12-23,views,1,1
 ADLoc,2026-12-24,views,0,0
 ADLoc,2026-12-25,views,1,1
+ADLoc,2026-12-26,views,0,0
 ADTomo,2026-07-26,clones,0,0
 ADTomo,2026-07-27,clones,1,1
 ADTomo,2026-07-28,clones,2,2
@@ -764,6 +768,7 @@ ADTomo,2026-12-22,clones,8,4
 ADTomo,2026-12-23,clones,1,1
 ADTomo,2026-12-24,clones,1,1
 ADTomo,2026-12-25,clones,5,4
+ADTomo,2026-12-26,clones,0,0
 ADTomo,2026-07-26,views,0,0
 ADTomo,2026-07-27,views,0,0
 ADTomo,2026-07-28,views,2,2
@@ -917,6 +922,7 @@ ADTomo,2026-12-22,views,0,0
 ADTomo,2026-12-23,views,1,1
 ADTomo,2026-12-24,views,0,0
 ADTomo,2026-12-25,views,2,2
+ADTomo,2026-12-26,views,0,0
 ADTomo.jl,2026-07-26,clones,2,2
 ADTomo.jl,2026-07-27,clones,0,0
 ADTomo.jl,2026-07-28,clones,0,0
@@ -1378,6 +1384,7 @@ CCTorch,2026-12-22,clones,2,2
 CCTorch,2026-12-23,clones,1,1
 CCTorch,2026-12-24,clones,4,4
 CCTorch,2026-12-25,clones,2,2
+CCTorch,2026-12-26,clones,2,2
 CCTorch,2026-07-26,views,2,1
 CCTorch,2026-07-27,views,0,0
 CCTorch,2026-07-28,views,3,2
@@ -1531,6 +1538,7 @@ CCTorch,2026-12-22,views,6,2
 CCTorch,2026-12-23,views,0,0
 CCTorch,2026-12-24,views,3,3
 CCTorch,2026-12-25,views,0,0
+CCTorch,2026-12-26,views,0,0
 DASNet,2026-11-06,clones,0,0
 DASNet,2026-11-07,clones,0,0
 DASNet,2026-11-08,clones,0,0
@@ -1582,6 +1590,7 @@ DASNet,2026-12-23,clones,0,0
 DASNet,2026-12-24,clones,1,1
 DASNet,2026-12-25,clones,0,0
 DASNet,2026-12-26,clones,1,1
+DASNet,2026-12-27,clones,0,0
 DASNet,2026-11-06,views,0,0
 DASNet,2026-11-07,views,0,0
 DASNet,2026-11-08,views,0,0
@@ -1633,6 +1642,7 @@ DASNet,2026-12-23,views,0,0
 DASNet,2026-12-24,views,2,2
 DASNet,2026-12-25,views,4,4
 DASNet,2026-12-26,views,0,0
+DASNet,2026-12-27,views,0,0
 DAS_Seismology_Workshop,2026-07-26,clones,2,2
 DAS_Seismology_Workshop,2026-07-27,clones,16,6
 DAS_Seismology_Workshop,2026-07-28,clones,2,2
@@ -1786,6 +1796,7 @@ DAS_Seismology_Workshop,2026-12-22,clones,2,1
 DAS_Seismology_Workshop,2026-12-23,clones,3,2
 DAS_Seismology_Workshop,2026-12-24,clones,1,1
 DAS_Seismology_Workshop,2026-12-25,clones,1,1
+DAS_Seismology_Workshop,2026-12-26,clones,3,2
 DAS_Seismology_Workshop,2026-07-26,views,1,1
 DAS_Seismology_Workshop,2026-07-27,views,6,2
 DAS_Seismology_Workshop,2026-07-28,views,2,2
@@ -1939,6 +1950,7 @@ DAS_Seismology_Workshop,2026-12-22,views,2,1
 DAS_Seismology_Workshop,2026-12-23,views,1,1
 DAS_Seismology_Workshop,2026-12-24,views,1,1
 DAS_Seismology_Workshop,2026-12-25,views,7,3
+DAS_Seismology_Workshop,2026-12-26,views,12,2
 DeepDenoiser,2026-07-26,clones,1,1
 DeepDenoiser,2026-07-27,clones,4,4
 DeepDenoiser,2026-07-28,clones,10,8
@@ -2092,6 +2104,7 @@ DeepDenoiser,2026-12-22,clones,4,4
 DeepDenoiser,2026-12-23,clones,7,6
 DeepDenoiser,2026-12-24,clones,8,6
 DeepDenoiser,2026-12-25,clones,3,2
+DeepDenoiser,2026-12-26,clones,16,14
 DeepDenoiser,2026-07-26,views,10,7
 DeepDenoiser,2026-07-27,views,8,5
 DeepDenoiser,2026-07-28,views,10,8
@@ -2245,6 +2258,7 @@ DeepDenoiser,2026-12-22,views,12,4
 DeepDenoiser,2026-12-23,views,26,24
 DeepDenoiser,2026-12-24,views,36,25
 DeepDenoiser,2026-12-25,views,9,9
+DeepDenoiser,2026-12-26,views,12,8
 EPS130_Seismology,2026-07-26,clones,0,0
 EPS130_Seismology,2026-07-27,clones,0,0
 EPS130_Seismology,2026-07-28,clones,0,0
@@ -2706,6 +2720,7 @@ EPS207_Observational_Seismology,2026-12-22,clones,0,0
 EPS207_Observational_Seismology,2026-12-23,clones,0,0
 EPS207_Observational_Seismology,2026-12-24,clones,4,3
 EPS207_Observational_Seismology,2026-12-25,clones,0,0
+EPS207_Observational_Seismology,2026-12-26,clones,1,1
 EPS207_Observational_Seismology,2026-07-26,views,0,0
 EPS207_Observational_Seismology,2026-07-27,views,0,0
 EPS207_Observational_Seismology,2026-07-28,views,0,0
@@ -2859,6 +2874,7 @@ EPS207_Observational_Seismology,2026-12-22,views,4,4
 EPS207_Observational_Seismology,2026-12-23,views,0,0
 EPS207_Observational_Seismology,2026-12-24,views,0,0
 EPS207_Observational_Seismology,2026-12-25,views,0,0
+EPS207_Observational_Seismology,2026-12-26,views,0,0
 EPS88_PyEarth,2026-07-26,clones,0,0
 EPS88_PyEarth,2026-07-27,clones,0,0
 EPS88_PyEarth,2026-07-28,clones,0,0
@@ -3012,6 +3028,8 @@ EPS88_PyEarth,2026-12-22,clones,1,1
 EPS88_PyEarth,2026-12-23,clones,3,2
 EPS88_PyEarth,2026-12-24,clones,5,3
 EPS88_PyEarth,2026-12-25,clones,2,2
+EPS88_PyEarth,2026-12-26,clones,0,0
+EPS88_PyEarth,2026-12-27,clones,3,3
 EPS88_PyEarth,2026-07-26,views,1,1
 EPS88_PyEarth,2026-07-27,views,0,0
 EPS88_PyEarth,2026-07-28,views,0,0
@@ -3165,6 +3183,8 @@ EPS88_PyEarth,2026-12-22,views,4,4
 EPS88_PyEarth,2026-12-23,views,0,0
 EPS88_PyEarth,2026-12-24,views,2,2
 EPS88_PyEarth,2026-12-25,views,0,0
+EPS88_PyEarth,2026-12-26,views,2,2
+EPS88_PyEarth,2026-12-27,views,0,0
 EQNet,2026-07-26,clones,0,0
 EQNet,2026-07-27,clones,11,5
 EQNet,2026-07-28,clones,5,4
@@ -3318,6 +3338,7 @@ EQNet,2026-12-22,clones,14,7
 EQNet,2026-12-23,clones,13,4
 EQNet,2026-12-24,clones,7,7
 EQNet,2026-12-25,clones,15,7
+EQNet,2026-12-26,clones,13,11
 EQNet,2026-07-26,views,6,3
 EQNet,2026-07-27,views,16,7
 EQNet,2026-07-28,views,7,3
@@ -3471,6 +3492,7 @@ EQNet,2026-12-22,views,4,3
 EQNet,2026-12-23,views,6,4
 EQNet,2026-12-24,views,6,2
 EQNet,2026-12-25,views,37,6
+EQNet,2026-12-26,views,3,3
 Earthquake_Catalog_Workshop,2026-07-26,clones,0,0
 Earthquake_Catalog_Workshop,2026-07-27,clones,0,0
 Earthquake_Catalog_Workshop,2026-07-28,clones,4,3
@@ -3624,6 +3646,7 @@ Earthquake_Catalog_Workshop,2026-12-22,clones,2,2
 Earthquake_Catalog_Workshop,2026-12-23,clones,3,3
 Earthquake_Catalog_Workshop,2026-12-24,clones,8,7
 Earthquake_Catalog_Workshop,2026-12-25,clones,6,5
+Earthquake_Catalog_Workshop,2026-12-26,clones,4,4
 Earthquake_Catalog_Workshop,2026-07-26,views,5,3
 Earthquake_Catalog_Workshop,2026-07-27,views,2,1
 Earthquake_Catalog_Workshop,2026-07-28,views,7,2
@@ -3777,6 +3800,7 @@ Earthquake_Catalog_Workshop,2026-12-22,views,7,3
 Earthquake_Catalog_Workshop,2026-12-23,views,0,0
 Earthquake_Catalog_Workshop,2026-12-24,views,1,1
 Earthquake_Catalog_Workshop,2026-12-25,views,2,1
+Earthquake_Catalog_Workshop,2026-12-26,views,1,1
 Earthquake_Deep_Catalog,2026-07-26,clones,0,0
 Earthquake_Deep_Catalog,2026-07-27,clones,0,0
 Earthquake_Deep_Catalog,2026-07-28,clones,0,0
@@ -4358,6 +4382,7 @@ INVerse,2026-12-22,clones,1,1
 INVerse,2026-12-23,clones,0,0
 INVerse,2026-12-24,clones,0,0
 INVerse,2026-12-25,clones,0,0
+INVerse,2026-12-26,clones,1,1
 INVerse,2026-07-26,views,0,0
 INVerse,2026-07-27,views,0,0
 INVerse,2026-07-28,views,0,0
@@ -4511,6 +4536,7 @@ INVerse,2026-12-22,views,1,1
 INVerse,2026-12-23,views,0,0
 INVerse,2026-12-24,views,0,0
 INVerse,2026-12-25,views,0,0
+INVerse,2026-12-26,views,0,0
 PhaseNet,2026-07-26,clones,10,7
 PhaseNet,2026-07-27,clones,11,8
 PhaseNet,2026-07-28,clones,9,8
@@ -4664,6 +4690,7 @@ PhaseNet,2026-12-22,clones,324,107
 PhaseNet,2026-12-23,clones,265,123
 PhaseNet,2026-12-24,clones,120,107
 PhaseNet,2026-12-25,clones,373,27
+PhaseNet,2026-12-26,clones,69,26
 PhaseNet,2026-07-26,views,39,24
 PhaseNet,2026-07-27,views,45,27
 PhaseNet,2026-07-28,views,66,18
@@ -4817,6 +4844,7 @@ PhaseNet,2026-12-22,views,90,26
 PhaseNet,2026-12-23,views,46,34
 PhaseNet,2026-12-24,views,46,35
 PhaseNet,2026-12-25,views,18,11
+PhaseNet,2026-12-26,views,6,6
 QuakeFlow,2026-07-26,clones,2,2
 QuakeFlow,2026-07-27,clones,1,1
 QuakeFlow,2026-07-28,clones,1,1
@@ -4970,6 +4998,7 @@ QuakeFlow,2026-12-22,clones,11,8
 QuakeFlow,2026-12-23,clones,221,18
 QuakeFlow,2026-12-24,clones,17,14
 QuakeFlow,2026-12-25,clones,335,16
+QuakeFlow,2026-12-26,clones,30,15
 QuakeFlow,2026-07-26,views,10,7
 QuakeFlow,2026-07-27,views,6,3
 QuakeFlow,2026-07-28,views,6,4
@@ -5123,6 +5152,7 @@ QuakeFlow,2026-12-22,views,5,4
 QuakeFlow,2026-12-23,views,3,2
 QuakeFlow,2026-12-24,views,5,4
 QuakeFlow,2026-12-25,views,4,4
+QuakeFlow,2026-12-26,views,1,1
 ZipDAS,2026-07-26,clones,0,0
 ZipDAS,2026-07-27,clones,0,0
 ZipDAS,2026-07-28,clones,1,1
@@ -5276,6 +5306,7 @@ ZipDAS,2026-12-22,clones,0,0
 ZipDAS,2026-12-23,clones,1,1
 ZipDAS,2026-12-24,clones,1,1
 ZipDAS,2026-12-25,clones,0,0
+ZipDAS,2026-12-26,clones,0,0
 ZipDAS,2026-07-26,views,0,0
 ZipDAS,2026-07-27,views,0,0
 ZipDAS,2026-07-28,views,0,0
@@ -5429,6 +5460,7 @@ ZipDAS,2026-12-22,views,1,1
 ZipDAS,2026-12-23,views,1,1
 ZipDAS,2026-12-24,views,0,0
 ZipDAS,2026-12-25,views,0,0
+ZipDAS,2026-12-26,views,0,0
 ai4eps.github.io,2026-07-26,clones,0,0
 ai4eps.github.io,2026-07-27,clones,0,0
 ai4eps.github.io,2026-07-28,clones,0,0
@@ -5582,6 +5614,7 @@ ai4eps.github.io,2026-12-22,clones,0,0
 ai4eps.github.io,2026-12-23,clones,0,0
 ai4eps.github.io,2026-12-24,clones,0,0
 ai4eps.github.io,2026-12-25,clones,0,0
+ai4eps.github.io,2026-12-26,clones,1,1
 ai4eps.github.io,2026-07-26,views,0,0
 ai4eps.github.io,2026-07-27,views,0,0
 ai4eps.github.io,2026-07-28,views,0,0
@@ -5735,6 +5768,7 @@ ai4eps.github.io,2026-12-22,views,0,0
 ai4eps.github.io,2026-12-23,views,0,0
 ai4eps.github.io,2026-12-24,views,0,0
 ai4eps.github.io,2026-12-25,views,0,0
+ai4eps.github.io,2026-12-26,views,1,1
 datasets,2026-07-26,clones,1,1
 datasets,2026-07-27,clones,0,0
 datasets,2026-07-28,clones,0,0
@@ -6504,6 +6538,7 @@ models,2026-12-22,clones,0,0
 models,2026-12-23,clones,0,0
 models,2026-12-24,clones,1,1
 models,2026-12-25,clones,0,0
+models,2026-12-26,clones,0,0
 models,2026-07-26,views,0,0
 models,2026-07-27,views,0,0
 models,2026-07-28,views,0,0
@@ -6657,6 +6692,7 @@ models,2026-12-22,views,0,0
 models,2026-12-23,views,0,0
 models,2026-12-24,views,0,0
 models,2026-12-25,views,9,1
+models,2026-12-26,views,3,1
 papers,2026-07-26,clones,0,0
 papers,2026-07-27,clones,0,0
 papers,2026-07-28,clones,1,1
@@ -6810,6 +6846,7 @@ papers,2026-12-22,clones,0,0
 papers,2026-12-23,clones,0,0
 papers,2026-12-24,clones,0,0
 papers,2026-12-25,clones,0,0
+papers,2026-12-26,clones,0,0
 papers,2026-07-26,views,0,0
 papers,2026-07-27,views,0,0
 papers,2026-07-28,views,0,0
@@ -6963,6 +7000,7 @@ papers,2026-12-22,views,0,0
 papers,2026-12-23,views,0,0
 papers,2026-12-24,views,0,0
 papers,2026-12-25,views,0,0
+papers,2026-12-26,views,0,0
 software,2026-07-26,clones,1,1
 software,2026-07-27,clones,0,0
 software,2026-07-28,clones,0,0
@@ -7116,6 +7154,7 @@ software,2026-12-22,clones,0,0
 software,2026-12-23,clones,0,0
 software,2026-12-24,clones,0,0
 software,2026-12-25,clones,0,0
+software,2026-12-26,clones,1,1
 software,2026-07-26,views,0,0
 software,2026-07-27,views,0,0
 software,2026-07-28,views,0,0
@@ -7269,3 +7308,4 @@ software,2026-12-22,views,2,2
 software,2026-12-23,views,0,0
 software,2026-12-24,views,0,0
 software,2026-12-25,views,0,0
+software,2026-12-26,views,0,0
